@@ -1,0 +1,12 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+'DigitColumns.exists_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DigitColumns.unique_entry' depends on axioms: [propext, Quot.sound]
+'DigitColumns.column_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DigitColumns.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DigitColumns.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DigitColumns.recurrence_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DigitColumns.column_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+base 3, column 2, row 3: entry, prediction, actual = (61, 555, 543)
+base 3, column 2, row 4: entry, prediction, actual = (168, 1518, 1518)
+base 3, column 2, row 5: entry, prediction, actual = (543, 4893, 4893)
+PASS: Lean accepted the file. Seven axiom reports and three examples checked.
